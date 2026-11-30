@@ -87,17 +87,17 @@ const ShoppingCart = () => {
     let itemsContent;
 
     if (isEmpty) {
-        itemsContent = <p>Your cart is empty.</p>;
+        itemsContent = <p className="py-8 text-center text-stone">Your cart is empty.</p>;
     } else {
         itemsContent = (
-            <table className="cart-table">
-                <thead>
+            <table className="w-full bg-white text-left">
+                <thead className="border-b border-line bg-brand-light text-brand-dark">
                     <tr>
-                        <th></th>
-                        <th>Items</th>
-                        <th>Price</th>
-                        <th>Quantity</th>
-                        <th>Subtotal</th>
+                        <th className="p-3"></th>
+                        <th className="p-3">Items</th>
+                        <th className="p-3">Price</th>
+                        <th className="p-3">Quantity</th>
+                        <th className="p-3">Subtotal</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -115,12 +115,12 @@ const ShoppingCart = () => {
 
 
     return (
-        <div className="shopping-cart">
-            <h1>Shopping Cart</h1>
+        <div>
+            <h1 className="mb-6 text-3xl font-bold text-brand">Shopping Cart</h1>
 
             {itemsContent}
 
-            <div className="cart-bottom">
+            <div className="mt-8 flex flex-wrap items-start gap-8">
                 <ShippingOptions
                     method={method}
                     destination={destination}

@@ -166,8 +166,8 @@ const Browse = () => {
                     <SortSelector sortBy={sortBy} handleSortChange={handleSortChange} />
 
                     <div className="my-4 flex items-center gap-4">
-                        <span>Results: {sortedProducts.length}</span>
-                        <button onClick={handleClearAll} className="rounded-lg border border-line bg-white px-3 py-1 text-sm hover:bg-brand-light">Clear All</button>
+                        <span>{sortedProducts.length} Results</span>
+                        <button onClick={handleClearAll} className="rounded-lg border border-line bg-white px-3 py-1 text-sm hover:bg-brand-light">Clear Filters</button>
                     </div>
 
                     <ProductGrid products={displayedProducts} />
