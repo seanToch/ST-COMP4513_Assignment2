@@ -1,10 +1,10 @@
 import { useEffect, useRef } from 'react';
 
-// Dialog Box Function
+// Dialog Box Function -- Assisted/Troubleshot With Claude.ai
 const AboutDialog = (props) => {
   const dialogRef = useRef(null);
 
-  // If Open state is true, show modal else hide the box
+  // If Open state is true, show modal else hide the box -- Assisted/Troubleshot With Claude.ai
   useEffect(() => {
     if (props.open) {
       dialogRef.current.showModal();
@@ -13,7 +13,7 @@ const AboutDialog = (props) => {
     }
   }, [props.open]);
 
-  // Return Dialog Markup 
+  // Return Dialog Markup -- Assisted/Troubleshot With Claude.ai
   return (
     <dialog ref={dialogRef} onClose={props.onClose} className="max-h-[80vh] w-full max-w-lg rounded-xl bg-white backdrop:bg-black/60">
       <div className="relative p-6">

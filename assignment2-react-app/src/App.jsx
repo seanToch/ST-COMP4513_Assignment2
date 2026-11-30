@@ -18,7 +18,7 @@ import loadingGif from './assets/loading.gif';
 
 
 function App() {
-  // State for the About dialog
+  // State for the About dialog -- Assisted/Troubleshot With Claude.ai
   const [aboutOpen, setAboutOpen] = useState(false);
 
   // Pulling Loading and Error from Context Provider
@@ -30,7 +30,7 @@ function App() {
   if (loading) {
     content = (
       <div className="flex justify-center py-16">
-+        <img src={loadingGif} alt="Loading products" className="w-20" />
+        <img src={loadingGif} alt="Loading products" className="w-20" />
       </div>)
   } else if (error) {
     content = <p className="py-16 text-center text-danger">Oops... {error}</p>;
@@ -45,6 +45,7 @@ function App() {
     );
   }
 
+  // SetAboutOpen Lines Assisted/Troubleshot With Claude.ai
   return (
     <div className="flex min-h-screen flex-col">
       <Header openAbout={() => setAboutOpen(true)} />

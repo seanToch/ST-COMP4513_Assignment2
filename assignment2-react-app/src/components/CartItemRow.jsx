@@ -12,7 +12,7 @@ const CartItemRow = (props) => {
                     aria-label={`Remove ${item.title}`}
                     className="h-7 w-7 rounded-full border border-danger text-danger hover:bg-danger hover:text-white"
                 >
-                    -
+                    X
                 </button>
             </td>
             <td className="p-3">
