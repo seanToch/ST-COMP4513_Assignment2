@@ -23,7 +23,7 @@ const SingleProduct = () => {
 
     // Incorrect ID Error
     if (product === undefined) {
-        return <p>Product not found.</p>;
+        return <p className="py-16 text-center text-stone">Product not found.</p>;
     }
 
     // Calls addTOCart With This ProDuct And Chosen Quantity
@@ -32,13 +32,13 @@ const SingleProduct = () => {
     };
 
     return (
-        <div className="single-product">
+        <div className="space-y-8">
             <Breadcrumb title={product.title} />
 
-            <div className="product-top">
+            <div className="flex flex-wrap gap-8">
                 <ProductImage image={product.images[0]} title={product.title} />
 
-                <div className="product-details">
+                <div className="min-w-72 flex-1 space-y-4">
                     <ProductInfo product={product} />
                     <AddToCart inStock={product.stock > 0} handleAddToCart={handleAddToCart} />
                 </div>

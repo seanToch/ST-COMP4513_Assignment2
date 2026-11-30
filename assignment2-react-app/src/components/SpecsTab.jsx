@@ -2,7 +2,7 @@
 const SpecsTab = (props) => {
 
     return (
-        <ul className="specs">
+        <ul className="space-y-2">
             <li><strong>Weight:</strong> {props.product.weight} kg</li>
             <li>
                 <strong>Dimensions:</strong> {props.product.dimensions.width} x {props.product.dimensions.height} x {props.product.dimensions.depth} cm

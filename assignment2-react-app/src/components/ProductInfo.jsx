@@ -14,20 +14,20 @@ const ProductInfo = (props) => {
 
     // ReturnsInfo With The Rating
     return (
-        <div className="product-info">
-            <h1>{props.product.title}</h1>
-            <p className="price">${props.product.price.toFixed(2)}</p>
-            <p>SKU: {props.product.sku} </p>
+        <div className="space-y-3">
+            <h1 className="text-3xl font-bold text-brand">{props.product.title}</h1>
+            <p className="text-2xl font-semibold">${props.product.price.toFixed(2)}</p>
+            <p className="text-sm text-stone">SKU: {props.product.sku} </p>
             <p><ProductRating rating={props.product.rating} /> ({props.product.rating})</p>
 
-            <ul className="tags">
+            <ul className="flex flex-wrap gap-2">
                 {props.product.tags.map(tag => (
-                    <li key={tag} className="tag">{tag}</li>
+                    <li key={tag} className="rounded-full bg-brand-light px-3 py-0.5 text-sm text-brand-dark">{tag}</li>
                 ))}
             </ul>
 
             <p><strong>{stockMessage}</strong></p>
-            <p>{props.product.description}</p>
+            <p className="text-stone">{props.product.description}</p>
         </div>
     );
 };

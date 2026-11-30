@@ -19,17 +19,17 @@ const ProductTabs = (props) => {
 
     // Toggles Between The Two Tabs
     return (
-        <section className="product-tabs">
-            <div className="tab-buttons">
-                <button className="tab-btn" onClick={() => setActiveTab('specs')}>
+        <section className="rounded-xl border border-line bg-white">
+            <div className="flex gap-2 border-b border-line p-2">
+                <button className="rounded-lg px-4 py-2 font-medium text-brand hover:bg-brand-light" onClick={() => setActiveTab('specs')}>
                     Specifications
                 </button>
-                <button className="tab-btn" onClick={() => setActiveTab('reviews')}>
+                <button className="rounded-lg px-4 py-2 font-medium text-brand hover:bg-brand-light" onClick={() => setActiveTab('reviews')}>
                     Reviews ({reviewCount})
                 </button>
             </div>
 
-            <div className="tab-content">{tabContent}</div>
+            <div className="p-4">{tabContent}</div>
         </section>
     );
 };
