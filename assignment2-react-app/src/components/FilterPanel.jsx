@@ -8,8 +8,8 @@ import PriceFilter from './filters/PriceFilter.jsx';
 // Side Filter That Holds All Filter Controls
 const FilterPanel = (props) => {
     return (
-        <aside className="filter-panel">
-            <h2>Filter</h2>
+        <aside className="w-60 shrink-0 space-y-3 self-start rounded-xl border border-line bg-white p-4">
+           <h2 className="text-lg font-semibold text-brand">Filter Items</h2>
             <NameFilter name={props.currentFilters.name} updateFilter={props.updateFilters} />
             <CategoryFilter
                 categories={props.categories}

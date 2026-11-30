@@ -152,9 +152,9 @@ const Browse = () => {
         // Returns Filters, Sort Dropdown, Results Count And Product Grid
     return (
         <div className="browse">
-            <h1  className="text-3xl font-bold text-brand">Browse</h1>
+            <h1 className="text-3xl font-bold text-brand">Browse</h1>
 
-            <div className="browse-layout">
+            <div className="mt-6 flex items-start gap-6">
                 <FilterPanel
                     currentFilters={filters}
                     categories={categories}
@@ -162,12 +162,12 @@ const Browse = () => {
                     toggleFilterItem={toggleFilterItem}
                 />
 
-                <div className="browse-results">
+                <div className="min-w-0 flex-1">
                     <SortSelector sortBy={sortBy} handleSortChange={handleSortChange} />
 
-                    <div className="results-bar">
+                    <div className="my-4 flex items-center gap-4">
                         <span>Results: {sortedProducts.length}</span>
-                        <button onClick={handleClearAll}>Clear All</button>
+                        <button onClick={handleClearAll} className="rounded-lg border border-line bg-white px-3 py-1 text-sm hover:bg-brand-light">Clear All</button>
                     </div>
 
                     <ProductGrid products={displayedProducts} />

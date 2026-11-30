@@ -6,14 +6,16 @@ const RatingFilter = (props) => {
 
     return (
         <details>
+            <summary className="cursor-pointer font-bold text-brand">Rating</summary>
             {starOptions.map(stars => (
-                <label key={stars} className={props.selected.includes(stars) ? 'filter-active' : ''}>
+                <label key={stars} className="mt-1 flex items-center gap-2">
                     <input
                         type="checkbox"
                         checked={props.selected.includes(stars)}
                         onChange={() => props.toggleFilterItem('ratings', stars)}
+                        className="accent-brand"
                     />
-                    {'★'.repeat(stars)}
+                    <span className="text-star">{'★'.repeat(stars)}</span>
                 </label>
             ))}
         </details>
