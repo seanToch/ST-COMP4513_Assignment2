@@ -10,7 +10,8 @@
 
 
 
-**External Learning Resources**
+
+**EXTERNAL LEARNING RESOURCES**
 
 ***General:*** Overall, google searches were used quite heavily when determining what to use for certain features. Any new concepts I would typically first use W3schools.com or ReactRouter.com to get a basic understanding. Generative AI was used to delve deeper into learning the topic if needed.
 
