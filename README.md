@@ -24,3 +24,7 @@
 ***Math.Ceil|Math.Floor:*** Used to round up for down in multiple locations such as ratings filter, cart count and pageinations: https://www.w3schools.com/jsref/jsref_ceil.asp
 
 ***ToFixed:*** USed in many places to round price values to 2 decimals. Learned Via W3Schools: https://www.w3schools.com/jsref/jsref_tofixed.asp
+
+***Repeat:*** Learned .Repeat through W3Schools and used it for the rating stars component with a start character: https://www.w3schools.com/jsref/jsref_repeat.asp
+
+***Slice*** Learned through W3Schools. Was used to take a chunk out of the main products array for either featured products or the browse pages: https://www.w3schools.com/jsref/jsref_slice_array.asp
