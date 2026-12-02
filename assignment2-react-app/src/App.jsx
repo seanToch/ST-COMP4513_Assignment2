@@ -1,6 +1,7 @@
 // Import Tools
 import { useState, useContext } from 'react';
 import { Routes, Route } from 'react-router-dom';
+import { Toaster } from 'react-hot-toast';
 
 // Import Context
 import { ProductsContext } from './context/ProductsContext.jsx';
@@ -51,6 +52,7 @@ function App() {
       <Header openAbout={() => setAboutOpen(true)} />
       <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-8">{content}</main>
       <Footer />
+      <Toaster />
       <AboutDialog open={aboutOpen} onClose={() => setAboutOpen(false)} />
     </div>
   );

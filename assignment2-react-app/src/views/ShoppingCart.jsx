@@ -2,6 +2,7 @@
 import { useState, useContext } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { CartContext } from '../context/CartContext';
+import toast, { Toaster } from 'react-hot-toast';
 
 // Import Components
 import CartItemRow from '../components/CartItemRow.jsx';
@@ -65,12 +66,13 @@ const ShoppingCart = () => {
     const handleConfirmDelete = () => {
         removeFromCart(itemToDelete.id);
         setItemToDelete(null);
+        toast.success(`${itemToDelete.title} Removed From Cart. NOT YIPPEE:(`);
     };
 
 
     // Checkout: Alert, Empty The Cart, Go To Home
     const handleCheckout = () => {
-        alert('Order placed. Thank you!');
+        toast.success(`Order Placed. TURBO YIPPEE!`);
         clearCart();
         navigate('/');
     };

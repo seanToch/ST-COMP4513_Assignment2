@@ -3,6 +3,7 @@ import { useState, useContext } from 'react';
 import { useParams } from 'react-router-dom';
 import { ProductsContext } from '../context/ProductsContext';
 import { CartContext } from '../context/CartContext';
+import { toast } from 'react-hot-toast';
 
 // Import Components
 import Breadcrumb from '../components/Breadcrumb.jsx';
@@ -26,9 +27,10 @@ const SingleProduct = () => {
         return <p className="py-16 text-center text-stone">Product not found.</p>;
     }
 
-    // Calls addTOCart With This ProDuct And Chosen Quantity
+    // Calls addTOCart With This Product And Chosen Quantity. Displays Toast Msg
     const handleAddToCart = (quantity) => {
         addToCart(product, quantity);
+        toast.success(`${product.title} Added To Cart. YIPPEE!`);
     };
 
     return (
