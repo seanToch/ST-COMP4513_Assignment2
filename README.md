@@ -15,6 +15,8 @@
 
 ***General:*** Overall, google searches were used quite heavily when determining what to use for certain features. Any new concepts I would typically first use W3schools.com or ReactRouter.com to get a basic understanding. Generative AI was used to delve deeper into learning the topic if needed.
 
+***React-Hot-Toast:*** Used the official documentation to implement the toast messages: https://react-hot-toast.com/docs
+
 ***UseParams:*** USed W3Schools to get a basic understanding of the useParams hook. It was used in the single product view to retrive the supplied ID in the URL: https://www.w3schools.com/react/react_router.asp
 
 ***UseNavigate:*** Used ReactRouter to learn use navigate which I used in the checkout process as it must be triggered after other actions are completed such as clearing the cart context: https://reactrouter.com/api/hooks/useNavigate
