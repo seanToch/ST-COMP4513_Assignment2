@@ -1,5 +1,7 @@
 # COMP 4513 Assignment 2 DEV
 
+ASSIGNMENT 2 DEVELOPMENT REPO -- BrowserRouter Swapped For HashRouter Due To Hosting Issues
+
 **CODE CITATIONS**
 
 ***TailWind CSS:*** Site was styled using Tailwind CSS. My process for styling involved using Claude.ai to generate an initial inline class style which I then modifed to fit my liking and the theme of the site.
