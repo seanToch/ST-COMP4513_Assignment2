@@ -5,5 +5,6 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), 
-  tailwindcss()]
+  tailwindcss()],
+  base: '/ST-COMP4513_Assignment2_Live/',
 })
